@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GenomeLab | Bioinformatics &amp; Genomic Analysis Hub</title>
+<meta name="description" content="GenomeLab:explore 100 genome analysis and bioinformatics tools organized into 10 scientific sectors.">
+<link rel="icon" href="assets/default-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="brand" href="#home" aria-label="GenomeLab home">
+      <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#16A6A1"/><path d="M11 5c0 7 10 7 10 14s-10 7-10 8M21 5c0 7-10 7-10 14s10 7 10 8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+      <span><strong>GenomeLab</strong><small>Bioinformatics &amp; Genomic Analysis Hub</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav aria-label="Main navigation">
+      <ul id="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About the Platform</a></li>
+        <li><a href="#sectors">Scientific Sectors</a></li>
+        <li><a href="#tools">Explore Tools</a></li>
+        <li><a href="#research">Research Applications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="home">
+  <svg class="helix" id="helix" viewBox="0 0 200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+  <div class="wrap hero-in">
+    <p class="eyebrow">Explore Genomes. Understand Biology. Advance Research.</p>
+    <h1>Your Gateway to Genome Analysis &amp; Bioinformatics Tools</h1>
+    <p class="lead">Discover, explore, and understand 100 essential genome analysis tools organized into 10 scientific categories. GenomeLab brings together the computational resources you need to investigate genomes, identify genes, analyze mutations, compare sequences, study evolutionary relationships, and explore molecular biology.</p>
+    <div class="actions">
+      <a class="btn primary" href="#tools">Explore All Tools</a>
+      <a class="btn ghost" href="#sectors">Browse Scientific Sectors</a>
+      <a class="btn ghost" href="#workflow">Learn How It Works</a>
+    </div>
+    <dl class="hero-stats">
+      <div><dt id="hs-tools">100</dt><dd>Bioinformatics Tools</dd></div>
+      <div><dt id="hs-sectors">10</dt><dd>Scientific Sectors</dd></div>
+      <div><dt>One</dt><dd>Integrated Research Hub</dd></div>
+      <div><dt>&infin;</dt><dd>Unlimited Learning Opportunities</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec" id="about">
+  <div class="wrap">
+    <h2>What Is GenomeLab?</h2>
+    <div class="two">
+      <p>GenomeLab is an educational and research-oriented platform designed to simplify access to genome analysis and bioinformatics resources. It brings together 100 computational tools across 10 major scientific disciplines, creating a structured environment where researchers can discover the right analytical resources for their research questions.</p>
+      <p>Rather than simply listing software and online databases, GenomeLab provides an educational overview of each tool, explaining its scientific purpose, analytical capabilities, and potential applications in postgraduate research. The platform is particularly valuable for students and researchers working in microbiology, virology, microbial genomics, molecular genetics, and computational biology.</p>
+    </div>
+    <div class="grid feat" id="features"></div>
+  </div>
+</section>
+
+<section class="sec alt" id="sectors">
+  <div class="wrap">
+    <h2>Explore the 10 Scientific Sectors</h2>
+    <p class="sub">Navigate through the major stages and disciplines of modern genome analysis.</p>
+    <div class="grid sectors" id="sector-grid"></div>
+  </div>
+</section>
+
+<section class="sec" id="tools">
+  <div class="wrap">
+    <h2>Explore the Genome Analysis Toolkit</h2>
+    <p class="sub">Search and discover the computational tools used across modern genomic research.</p>
+
+    <div class="dash" aria-label="Platform statistics">
+      <div><b id="d-total">0</b><span>Total Tools</span></div>
+      <div><b id="d-sectors">0</b><span>Sectors</span></div>
+      <div><b id="d-avail">0</b><span>Tools with Links</span></div>
+      <div><b id="d-soon">0</b><span>Links Coming Soon</span></div>
+      <div><b id="d-pct">0%</b><span>Link Completion</span><i class="bar"><u id="d-bar"></u></i></div>
+    </div>
+
+    <div class="controls">
+      <div class="search">
+        <label for="q" class="sr">Search tools by name, keyword, function, or sector</label>
+        <input id="q" type="search" placeholder="Search tools, e.g. BLAST, ORF, SNP, phylogenetic tree, viral genome, GC content..." autocomplete="off">
+        <button id="clear" class="btn small ghost-dark" type="button" aria-label="Clear search" hidden>Clear</button>
+      </div>
+      <div class="selects">
+        <label>Link status
+          <select id="f-avail"><option value="all">All Tools</option><option value="ready">Link Ready</option><option value="soon">Link Coming Soon</option></select>
+        </label>
+        <label>Sort by
+          <select id="f-sort"><option value="default">Tool Number (1–100)</option><option value="az">Alphabetical (A–Z)</option><option value="za">Alphabetical (Z–A)</option></select>
+        </label>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Filter by scientific sector"></div>
+      <p class="count" id="count" aria-live="polite"></p>
+    </div>
+
+    <div class="sinfo" id="sector-info" hidden></div>
+    <div class="grid cards" id="grid"></div>
+    <div class="empty" id="empty" hidden></div>
+  </div>
+</section>
+
+<section class="sec alt" id="research">
+  <div class="wrap">
+    <h2>GenomeLab in Scientific Research</h2>
+    <p class="sub">How the platform supports different research disciplines.</p>
+    <div class="grid apps" id="apps"></div>
+  </div>
+</section>
+
+<section class="sec" id="workflow">
+  <div class="wrap">
+    <h2>From Raw Sequence to Biological Interpretation</h2>
+    <p class="sub">A general educational workflow. It is not a mandatory sequence: some analyses run in parallel or need different stages depending on the project.</p>
+    <ol class="flow" id="flow"></ol>
+  </div>
+</section>
+</main>
+
+<footer class="foot" id="contact">
+  <div class="wrap foot-in">
+    <div>
+      <h2>GenomeLab</h2>
+      <p>Bioinformatics &amp; Genomic Analysis Hub</p>
+      <p class="dim">Making genome analysis more accessible, understandable, and practical for the next generation of researchers.</p>
+    </div>
+    <nav aria-label="Footer navigation">
+      <h3>Navigate</h3>
+      <a href="#home">Home</a><a href="#about">About GenomeLab</a><a href="#sectors">Scientific Sectors</a><a href="#tools">Explore Tools</a><a href="#research">Research Applications</a>
+    </nav>
+    <div>
+      <h3>Contact</h3>
+      <p class="dim">Contact details coming soon.</p>
+      <p class="dim">Social media links coming soon.</p>
+    </div>
+  </div>
+  <div class="wrap copy">&copy; <span id="year"></span> GenomeLab. An educational platform for genome analysis and bioinformatics resources.</div>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="m-title" tabindex="-1">
+    <button class="x" id="m-close" aria-label="Close tool details">&times;</button>
+    <div id="m-body"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
