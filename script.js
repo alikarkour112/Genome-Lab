@@ -34,22 +34,22 @@ const TOOLS = [
     id: 2, icon: "ruler",
     name: "Genome Length Calculator",
     description: "Calculates the total number of nucleotides in a genome or individual sequence.",
-    phdApplication: "Calculates genome length, nucleotide composition, GC content, and sequence validity. It performs comparative genome analysis, pairwise length comparisons, and statistical outlier detection, while providing sequence visualization, reverse complement generation, and downloadable results in CSV and FASTA formats.",
+    phdApplication: "This tool calculates genome length, nucleotide composition, GC content, and sequence validity. It performs comparative genome analysis, pairwise length comparisons, and statistical outlier detection, while providing sequence visualization, reverse complement generation, and downloadable results in CSV and FASTA formats.",
     link: "https://genome-length-calculator-pxxykg7jtpaz2xigeofs3w.streamlit.app/"   // <-- paste the link of tool 2 here
   },
   {
     id: 3, icon: "pie",
     name: "GC Content Analyzer",
     description: "Calculates the percentage of guanine and cytosine nucleotides in a DNA or RNA sequence.",
-    phdApplication: "Studies nucleotide composition differences between viruses, hosts, and viral families.",
-    link: ""   // <-- paste the link of tool 3 here
+    phdApplication: "Theis tool supports uploading multiple FASTA and GenBank files simultaneously, enabling researchers and students to analyze and compare multiple nucleotide sequences efficiently.It provides an interactive platform for analyzing DNA and RNA sequences, calculating nucleotide composition, evaluating GC content, and exploring GC distribution across genomic regions.",
+    link: "https://nwjguimwn5gtuatg2zkcvv.streamlit.app/"   // <-- paste the link of tool 3 here
   },
   {
     id: 4, icon: "composition",
     name: "Nucleotide Composition Analyzer",
     description: "Calculates the frequencies and percentages of A, T, G, C, and U nucleotides.",
-    phdApplication: "Investigates nucleotide composition patterns and differences between viral genomes.",
-    link: ""   // <-- paste the link of tool 4 here
+    phdApplication: "This tool analyzes nucleotide composition in DNA and RNA sequences. It calculates nucleotide counts, frequencies, percentages, GC content, AT content, nucleotide skews, and GC variation across sequence regions using sliding-window analysis..",
+    link: "https://nucleotide-composition-analyzer-zqxyaxat6ezksczomhpmx8.streamlit.app/"   // <-- paste the link of tool 4 here
   },
   {
     id: 5, icon: "revcomp",
