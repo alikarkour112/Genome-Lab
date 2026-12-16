@@ -41,7 +41,7 @@ const TOOLS = [
     id: 3, icon: "pie",
     name: "GC Content Analyzer",
     description: "Calculates the percentage of guanine and cytosine nucleotides in a DNA or RNA sequence.",
-    phdApplication: "Theis tool supports uploading multiple FASTA and GenBank files simultaneously, enabling researchers and students to analyze and compare multiple nucleotide sequences efficiently.It provides an interactive platform for analyzing DNA and RNA sequences, calculating nucleotide composition, evaluating GC content, and exploring GC distribution across genomic regions.",
+    phdApplication: "This tool supports uploading multiple FASTA and GenBank files simultaneously, enabling researchers and students to analyze and compare multiple nucleotide sequences efficiently.It provides an interactive platform for analyzing DNA and RNA sequences, calculating nucleotide composition, evaluating GC content, and exploring GC distribution across genomic regions.",
     link: "https://nwjguimwn5gtuatg2zkcvv.streamlit.app/"   // <-- paste the link of tool 3 here
   },
   {
